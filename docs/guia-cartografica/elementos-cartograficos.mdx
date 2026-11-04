@@ -1,0 +1,107 @@
+---
+id: elementos-cartograficos
+title: 3. Elementos cartográficos requeridos
+sidebar_label: 3. Elementos cartográficos
+description: Componentes formales que debe incorporar todo layout o plantilla cartográfica.
+---
+
+# Elementos cartográficos requeridos
+
+Todo *layout* o plantilla cartográfica debe incorporar los siguientes elementos formales dentro de su composición visual.
+
+## a) Título del mapa
+
+Debe ser explícito y especificar la variable temática representada y la demarcación territorial.
+
+## b) Subtítulo
+
+Debe incluirse cuando sea necesario para completar o precisar el título.
+
+## c) Socio en territorio
+
+Indicar el nombre del socio en territorio, consultores o equipos técnicos responsables.
+
+## d) Logotipos institucionales
+
+Utilizar los logotipos que correspondan según el tipo de producto y las instituciones participantes. Cuando aplique, incluir al socio en territorio, consultores o equipos técnicos responsables. Su incorporación deberá respetar las directrices de uso de marca del Programa Somos Río Lempa.
+
+<figure className="doc-figure">
+  <img src="/img/guia-cartografica/combinacion-logotipos.png" alt="Ubicación y combinación de logotipos institucionales" />
+  <figcaption>Imagen 1. Ubicación y combinación de logotipos institucionales según corresponda.</figcaption>
+</figure>
+
+:::note Consulta de marca
+Para consultas sobre uso, ubicación o combinación de logotipos, escribe a la Coordinación de Educación y Comunicación: [nelson.rodriguez@rio.sv](mailto:nelson.rodriguez@rio.sv).
+:::
+
+## e) Leyenda
+
+La leyenda debe mostrar únicamente las capas necesarias para interpretar el mapa. Los nombres deben ser claros y comprensibles.
+
+| Orden | Tipo de información |
+|---:|---|
+| 1 | Puntos |
+| 2 | Líneas |
+| 3 | Polígonos |
+
+Dentro de cada grupo, las capas se ordenarán según su importancia temática. Evita nombres técnicos o de archivo: usa **“Microcuencas”** en lugar de `microcuenca_clip_v2.shp`.
+
+**Recursos:** [Organizar una leyenda en ArcGIS Pro](https://doc.esri.com/es/arcgis-pro/latest/help/layouts/work-with-a-legend.html) · [Configurar leyendas en QGIS](https://docs.qgis.org/3.44/es/docs/user_manual/print_layout/layout_items/layout_legend.html)
+
+## f) Flecha norte
+
+Debe situarse preferentemente en la esquina superior izquierda o derecha del cuerpo del mapa. Emplea un diseño técnico, modular y limpio; evita rosas de los vientos ornamentales o sobrecargadas.
+
+<figure className="doc-figure">
+  <img src="/img/guia-cartografica/flechas-norte.png" alt="Ejemplos de flechas norte recomendadas y no recomendadas" />
+  <figcaption>Imagen 2. Ejemplos de flechas norte recomendadas y no recomendadas.</figcaption>
+</figure>
+
+**Recursos:** [Flechas norte en ArcGIS Pro](https://doc.esri.com/es/arcgis-pro/latest/help/layouts/north-arrows.html) · [Flechas norte en QGIS](https://docs.qgis.org/3.44/es/docs/user_manual/print_layout/layout_items/layout_image.html)
+
+## g) Escala gráfica
+
+Es requerida para preservar la proporción visual ante reducciones, ampliaciones o cambios en el formato de impresión. Debe dividirse en subdivisiones métricas claras, expresadas en metros o kilómetros.
+
+## h) Escala numérica
+
+Indicar claramente la relación de proporción geométrica, por ejemplo: **Escala 1:25,000**.
+
+**Recursos:** [Barras de escala en ArcGIS Pro](https://doc.esri.com/es/arcgis-pro/latest/help/layouts/scale-bars.html) · [Barras de escala en QGIS](https://docs.qgis.org/3.44/es/docs/user_manual/print_layout/layout_items/layout_scale_bar.html)
+
+## i) Coordenadas o grilla de referencia
+
+La grilla debe corresponder al sistema de coordenadas utilizado y permitir la ubicación espacial de la información. En mapas elaborados en WGS 84 / UTM Zona 16N, las coordenadas deben expresarse en metros.
+
+Se recomienda:
+
+- utilizar líneas finas y discretas, preferentemente en gris suave o azul de baja intensidad;
+- mostrar valores de coordenadas en los bordes, legibles y sin interferir con otros elementos;
+- usar intervalos regulares y números enteros adecuados a la escala de representación;
+- mantener el mismo intervalo en los ejes X e Y cuando la composición lo permita; y
+- evitar cuadrículas demasiado densas.
+
+**Recursos:** [Grillas y retículas en ArcGIS Pro](https://doc.esri.com/es/arcgis-pro/latest/help/layouts/grids-and-graticules.html) · [Grillas en el elemento mapa de QGIS](https://docs.qgis.org/3.44/es/docs/user_manual/print_layout/layout_items/layout_map.html)
+
+## j) Fuentes de información
+
+Indicar capas, bases de datos e insumos utilizados, especificando la institución o responsable y, cuando esté disponible, el año de la información. Ejemplos: **MARN, CNR, USGS SRTM** o levantamiento de campo.
+
+## k) Información técnica del sistema de referencia
+
+Incluir la escala del mapa, sistema de proyección, datum y, cuando corresponda, el código EPSG utilizado.
+
+## l) Organización responsable y fecha
+
+Indicar la organización, consultoría o equipo técnico responsable de la elaboración, junto con el mes y año.
+
+<figure className="doc-figure">
+  <img src="/img/guia-cartografica/componentes-plantilla.png" alt="Componentes señalados de la plantilla cartográfica" />
+  <figcaption>Imagen 3. Componentes de la plantilla cartográfica.</figcaption>
+</figure>
+
+## Plantillas y diseños
+
+- [Descargar plantillas de mapas SRL para ArcGIS Pro y QGIS](https://riovivoorgsv-my.sharepoint.com/:f:/g/personal/susana_melgar_rio_sv/IgDtfj7wOIYDT6x7UOpPCe3LAcC8NTZumF6sH3fNOy3sBks?e=fxzvxX) *(el acceso puede depender de los permisos definidos por el Programa)*.
+- ArcGIS Pro: [Diseños](https://doc.esri.com/es/arcgis-pro/latest/help/layouts/layouts-in-arcgis-pro.html) y [agregar o importar un diseño](https://doc.esri.com/es/arcgis-pro/latest/help/layouts/add-a-layout-to-your-project.html).
+- QGIS: [Composición de impresión y plantillas](https://docs.qgis.org/3.44/es/docs/user_manual/print_layout/overview_layout.html).

@@ -1,0 +1,30 @@
+---
+id: informacion-geografica
+title: 5. Información geográfica que acompaña los productos
+sidebar_label: 5. Entrega de información
+description: Archivos, capas, tablas y metadatos que deben acompañar cada producto cartográfico.
+---
+
+# Información geográfica que acompaña los productos
+
+Para facilitar la consulta, actualización y reproducción de los mapas, cada producto cartográfico debe estar acompañado por la información geográfica utilizada o generada durante su preparación.
+
+La entrega incluirá, según corresponda:
+
+- **Capas vectoriales:** Shapefile (`.shp`) u otros formatos. Para Shapefile, incluir todos los archivos asociados (`.shp`, `.shx`, `.dbf`, `.prj`, entre otros).
+- **Capas ráster:** archivos usados en el análisis o representación, preferentemente en formatos georreferenciados como GeoTIFF (`.tif`).
+- **Tablas o bases de datos:** archivos `.xlsx`, `.csv` u otros utilizados para generar, vincular o complementar la información espacial.
+- **Capas generadas o procesadas:** productos derivados necesarios para comprender o reproducir el resultado.
+- **Metadata:** nombre de la capa, descripción, fuente, fecha, sistema de referencia, responsable y observaciones relevantes.
+
+Los archivos deben organizarse en una carpeta comprimida `.zip`, con nombres claros y sin espacios, tildes ni caracteres especiales.
+
+<figure className="doc-figure">
+  <img src="/img/guia-cartografica/estructura-entrega-zip.png" alt="Ejemplo de carpetas y archivos dentro de una entrega comprimida" />
+  <figcaption>Imagen 4. Ejemplo de estructura de carpetas para la entrega de información geográfica.</figcaption>
+</figure>
+
+## Enlaces de interés
+
+- ArcGIS Pro: [Uso y limitaciones del Shapefile](https://doc.esri.com/es/arcgis-pro/latest/help/data/shapefiles/working-with-shapefiles-in-arcgis-pro.html) · [Consultar y editar metadata](https://doc.esri.com/es/arcgis-pro/latest/help/metadata/view-and-edit-metadata.html)
+- QGIS: [Creación de capas](https://docs.qgis.org/3.44/es/docs/user_manual/managing_data_source/create_layers.html) · [Herramientas de metadata](https://docs.qgis.org/3.44/es/docs/user_manual/processing_algs/qgis/metadatatools.html)

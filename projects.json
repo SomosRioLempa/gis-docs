@@ -1,0 +1,16 @@
+[
+  {
+    "id": "guia-cartografica",
+    "title": "Guía cartográfica",
+    "eyebrow": "Equipo MIRA",
+    "description": "Lineamientos técnicos para elaborar, estandarizar y presentar cartografía del Programa Somos Río Lempa.",
+    "routeBasePath": "guia-cartografica",
+    "docsPath": "docs/guia-cartografica",
+    "sidebarPath": "sidebars/guia-cartografica.ts",
+    "version": "1.0",
+    "date": "Septiembre 2026",
+    "status": "Publicado",
+    "theme": "water",
+    "featured": true
+  }
+]

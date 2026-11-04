@@ -1,0 +1,44 @@
+---
+id: sistema-referencia-coordenadas
+title: 2. Sistema de Referencia de Coordenadas (CRS)
+sidebar_label: 2. Sistema de referencia (CRS)
+description: Sistemas de referencia recomendados para mapas, análisis y plataformas web.
+---
+
+# Sistema de Referencia de Coordenadas (CRS)
+
+Para cartografía de detalle y análisis local se utilizará preferentemente:
+
+<div className="crs-grid">
+  <div className="crs-card"><span>Datum</span><strong>WGS 84</strong></div>
+  <div className="crs-card"><span>Proyección</span><strong>UTM 16 Norte</strong></div>
+  <div className="crs-card"><span>Código</span><strong>EPSG:32616</strong></div>
+</div>
+
+- **Datum:** World Geodetic System 1984 (WGS 84).
+- **Proyección cartográfica:** Universal Transversa de Mercator (UTM), Zona 16 Norte.
+- **Código EPSG:** 32616.
+- **Unidades de medida:** metros.
+
+:::note Capas con otra referencia
+Cuando una capa provenga de otra fuente o sistema de referencia, deberá conservarse la información de su proyección original o indicarse claramente si fue reproyectada.
+:::
+
+## Información para visores y plataformas web
+
+Para información destinada a ArcGIS Online, visores web, geoportales u otras plataformas de mapas en línea, podrán utilizarse sistemas compatibles con el entorno web:
+
+- **WGS 84 geográfico - EPSG:4326**, para intercambio y publicación de datos.
+- **Web Mercator - EPSG:3857**, cuando sea requerido por la plataforma o mapa base utilizado.
+
+| Uso | Sistema recomendado |
+|---|---|
+| Mapas e informes | WGS 84 / UTM 16N - EPSG:32616 |
+| Análisis de área y distancia | WGS 84 / UTM 16N - EPSG:32616 |
+| Intercambio / publicación web | WGS 84 - EPSG:4326 |
+| Visualización con mapas base web | Web Mercator - EPSG:3857 |
+
+## Enlaces de interés
+
+- ArcGIS Pro: [Proyectar capas vectoriales](https://doc.esri.com/es/arcgis-pro/latest/tool-reference/data-management/project.html?tabs=dialog), [proyectar ráster](https://doc.esri.com/es/arcgis-pro/latest/tool-reference/data-management/project-raster.html?tabs=dialog) y [definir proyección](https://doc.esri.com/es/arcgis-pro/latest/tool-reference/data-management/define-projection.html?tabs=dialog).
+- QGIS: [Reproyectar y transformar datos](https://docs.qgis.org/3.44/es/docs/training_manual/vector_analysis/reproject_transform.html).
