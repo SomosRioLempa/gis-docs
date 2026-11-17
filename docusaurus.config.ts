@@ -16,10 +16,10 @@ const config: Config = {
   title: 'GIS Somos Río Lempa',
   tagline: 'Documentación geográfica abierta, clara y reutilizable',
   favicon: 'img/favicon.svg',
-  url: 'https://gis-srl.rio.sv',
+  url: 'https://gis-docs.rio.sv',
   baseUrl: '/',
   organizationName: 'somos-rio-lempa',
-  projectName: 'gis-srl-documentacion',
+  projectName: 'gis-documentacion',
   trailingSlash: false,
   onBrokenLinks: 'throw',
   markdown: {
@@ -75,7 +75,7 @@ const config: Config = {
       {name: 'theme-color', content: '#0c4e84'},
     ],
     navbar: {
-      title: 'GIS · Somos Río Lempa',
+      title: 'GIS - Somos Río Lempa',
       logo: {alt: 'Somos Río Lempa', src: 'img/brand/srl-logo.png'},
       hideOnScroll: true,
       items: [
@@ -87,7 +87,7 @@ const config: Config = {
           activeBaseRegex: '/guia-cartografica/',
         },
         {
-          href: 'https://gis-srl.rio.sv/downloads/guia-cartografica-somos-rio-lempa-v1.0.pdf',
+          href: 'https://gis-docs.rio.sv/downloads/guia-cartografica-somos-rio-lempa-v1.0.pdf',
           label: 'Descargar PDF',
           position: 'right',
           className: 'navbar-download',
@@ -106,7 +106,7 @@ const config: Config = {
           items: [
             {
               label: 'Descargar guía original (PDF)',
-              href: 'https://gis-srl.rio.sv/downloads/guia-cartografica-somos-rio-lempa-v1.0.pdf',
+              href: 'https://gis-docs.rio.sv/downloads/guia-cartografica-somos-rio-lempa-v1.0.pdf',
             },
           ],
         },
@@ -115,7 +115,7 @@ const config: Config = {
           items: [{label: 'susana.melgar@rio.sv', href: 'mailto:susana.melgar@rio.sv'}],
         },
       ],
-      copyright: `Programa Somos Río Lempa · Equipo MIRA · ${new Date().getFullYear()}`,
+      copyright: `Programa Somos Río Lempa - Equipo MIRA - ${new Date().getFullYear()}`,
     },
     colorMode: {
       defaultMode: 'light',
