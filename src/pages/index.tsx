@@ -62,9 +62,7 @@ export default function Home(): ReactNode {
         <section className={styles.principles}>
           <div className="container">
             <div className={styles.principleGrid}>
-              <article><span>01</span><h3>Claridad</h3><p>Contenido organizado para encontrar criterios técnicos sin fricción.</p></article>
-              <article><span>02</span><h3>Consistencia</h3><p>Una experiencia visual alineada con la identidad de Somos Río Lempa.</p></article>
-              <article><span>03</span><h3>Reutilización</h3><p>Arquitectura preparada para sumar nuevas guías en rutas independientes.</p></article>
+              
             </div>
           </div>
         </section>
