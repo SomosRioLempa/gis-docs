@@ -52,10 +52,13 @@ export const socialLinks: SocialLink[] = [
   {network: 'linkedin', label: 'LinkedIn de Somos Río Lempa', href: 'https://www.linkedin.com/company/somosriolempa-sv'},
 ];
 
-// TODO(SRL): agregar los logotipos (ver `logo`); mientras tanto se muestra el nombre.
+// Logos en static/img/brand/ (caja blanca de 124 × 64 px útiles). Sin `logo` se muestra el nombre.
 export const footerPartners: FooterPartners | null = {
   title: 'Co-líderes del programa',
-  items: [{name: 'CRS'}, {name: 'FIAES'}],
+  items: [
+    {name: 'CRS', logo: 'img/brand/crs-logo.svg', href: 'https://www.crs.org/'},
+    {name: 'FIAES', logo: 'img/brand/fiaes-logo.png', href: 'https://fiaes.org/'},
+  ],
 };
 
 // TODO(SRL): URLs de política de privacidad y términos de uso.

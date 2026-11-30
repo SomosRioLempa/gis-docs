@@ -29,7 +29,7 @@
   }
 
   .withPartners {
-    grid-template-columns: 1.4fr 2.2fr 1fr;
+    grid-template-columns: 1.3fr 2fr 1.5fr;
   }
 }
 
@@ -119,8 +119,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 7.5rem;
-  height: 4rem;
+  width: 9.5rem;
+  height: 5.25rem;
   padding: 0.625rem 0.875rem;
   border-radius: var(--srl-radius-sm);
   background: var(--srl-white);
