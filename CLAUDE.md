@@ -14,7 +14,7 @@ Stack:
 - React 19
 - TypeScript estricto
 - npm (existe `package-lock.json`)
-- Node.js ≥ 20 (CI usa Node 22)
+- Node.js ≥ 24 (CI usa Node 24 LTS)
 - GitHub Pages vía GitHub Actions
 - Búsqueda local: `@easyops-cn/docusaurus-search-local` (índice generado en el build, sin servicio externo)
 

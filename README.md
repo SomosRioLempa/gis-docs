@@ -6,7 +6,7 @@ Portal de documentación construido con Docusaurus. Publica una portada general 
 
 ## Requisitos
 
-- Node.js 20 o superior
+- Node.js 24 o superior
 - npm 10 o superior
 
 ## Ejecutar localmente

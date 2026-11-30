@@ -28,7 +28,7 @@
     "react-dom": "^19.0.0"
   },
   "engines": {
-    "node": ">=20.0"
+    "node": ">=24.0"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.10.2",
