@@ -2,7 +2,7 @@
 
 Proyecto Docusaurus desarrollado completamente en **TypeScript**.
 
-Portal de documentación construido con Docusaurus. Publica una portada general en `https://gis-srl.rio.sv/` y la Guía cartográfica en `https://gis-srl.rio.sv/guia-cartografica/`.
+Portal de documentación construido con Docusaurus. Publica una portada general en `https://gis-docs.rio.sv/` y la Guía cartográfica en `https://gis-docs.rio.sv/guia-cartografica/`.
 
 ## Requisitos
 
@@ -45,8 +45,8 @@ Ejecuta `npm run typecheck` antes de cada compilación o publicación. El flujo 
 1. Crea un repositorio y sube este proyecto a la rama `main`.
 2. En **Settings > Pages > Build and deployment**, selecciona **GitHub Actions**.
 3. El flujo `.github/workflows/deploy-pages.yml` compila y publica el sitio en cada `push` a `main`.
-4. En el DNS de `rio.sv`, crea un registro **CNAME** para `gis-srl` que apunte al dominio Pages de la cuenta u organización, por ejemplo `USUARIO.github.io`.
-5. En **Settings > Pages > Custom domain**, registra `gis-srl.rio.sv` y activa **Enforce HTTPS** cuando el certificado esté disponible.
+4. En el DNS de `rio.sv`, crea un registro **CNAME** para `gis-docs` que apunte al dominio Pages de la cuenta u organización, por ejemplo `USUARIO.github.io`.
+5. En **Settings > Pages > Custom domain**, registra `gis-docs.rio.sv` y activa **Enforce HTTPS** cuando el certificado esté disponible.
 
 El archivo `static/CNAME` ya contiene el dominio final. La configuración usa `baseUrl: '/'`, adecuada para el dominio personalizado.
 
@@ -88,6 +88,8 @@ Usa rutas ASCII en minúscula, sin tildes, separadas por guiones: `guia-cartogra
 ## Identidad visual
 
 - Colores institucionales: `#149fda`, `#089e49`, `#f18e21`, `#133b62`, `#0c4e84`.
-- Montserrat se incluye localmente para texto web.
-- Sitka se solicita como tipografía de apoyo; si no está instalada, se usa Georgia como alternativa y Montserrat permanece como fuente principal.
+- Tipografía del sitio web, servida localmente desde `static/fonts/` (fuentes variables woff2):
+  - **Fraunces**: títulos, cifras y citas. Respaldo: Constantia (Windows), Georgia.
+  - **Inter**: cuerpo, navegación, botones, formularios y metadatos. Respaldo: Segoe UI (Windows), fuente del sistema.
+- La tipografía del sitio web es independiente de la que la Guía cartográfica establece para los mapas.
 - Los recursos gráficos se extrajeron de los PDF suministrados. Cuando existan archivos maestros SVG/PNG, deben sustituirse conservando los mismos nombres de archivo.
