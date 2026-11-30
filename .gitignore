@@ -5,3 +5,7 @@ build/
 .env
 .DS_Store
 npm-debug.log*
+
+# Claude Code (archivos locales)
+.claude/settings.local.json
+CLAUDE.local.md
