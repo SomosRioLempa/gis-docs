@@ -224,7 +224,10 @@ h1 em, h2 em, h3 em { font-style: normal; color: var(--srl-highlight); }
   -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
 }
 .navbar__brand { gap: 0.75rem; min-height: var(--srl-target); border-radius: var(--srl-radius-sm); }
-.navbar__logo { height: 2.75rem; margin-right: 0; }
+.navbar__logo { height: 2.5rem; margin-right: 0; }
+@media (max-width: 420px) { .navbar__logo { height: 1.875rem; } }
+/* En pantallas muy estrechas el logo horizontal ya identifica el sitio */
+@media (max-width: 359px) { .navbar__title { display: none; } }
 .navbar__logo img { width: auto; height: 100%; }
 /* Título "Docs": etiqueta corta en mayúsculas junto al logo (como en el prototipo) */
 .navbar__title {

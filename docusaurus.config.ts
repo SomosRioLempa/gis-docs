@@ -105,7 +105,7 @@ const config: Config = {
     navbar: {
       // El logo lleva el nombre del Programa; el título se muestra como etiqueta "Docs".
       title: 'Docs',
-      logo: {alt: 'Somos Río Lempa', src: 'img/brand/srl-logo.png', width: 48, height: 44},
+      logo: {alt: 'Somos Río Lempa', src: 'img/brand/srl-logo-horizontal.png', width: 208, height: 40},
       hideOnScroll: false,
       items: [
         {to: '/', label: 'Inicio', position: 'left', activeBaseRegex: '^/$'},
@@ -131,9 +131,9 @@ const config: Config = {
       // reemplazar el archivo conservando el nombre o ajustar src/srcDark/width/height.
       logo: {
         alt: 'Somos Río Lempa',
-        src: 'img/brand/srl-wordmark.png',
-        width: 235,
-        height: 40,
+        src: 'img/brand/srl-logo-horizontal.png',
+        width: 260,
+        height: 50,
       },
       links: [
         {

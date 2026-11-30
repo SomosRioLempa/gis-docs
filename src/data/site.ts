@@ -7,7 +7,7 @@
  * `themeConfig.footer` de docusaurus.config.ts.
  */
 
-export type SocialNetwork = 'facebook' | 'instagram' | 'youtube';
+export type SocialNetwork = 'facebook' | 'instagram' | 'youtube' | 'linkedin';
 
 export interface SocialLink {
   network: SocialNetwork;
@@ -44,11 +44,12 @@ export interface LegalLink {
 // TODO(SRL): texto de misión aprobado para el footer, si se quiere distinto del tagline.
 export const footerDescription: string | null = null;
 
-// TODO(SRL): pegar las URLs oficiales. Cada icono aparece bajo el logo en cuanto su `href` tiene valor.
+// URLs oficiales. Un icono solo aparece si su `href` tiene valor.
 export const socialLinks: SocialLink[] = [
-  {network: 'facebook', label: 'Facebook de Somos Río Lempa', href: ''},
-  {network: 'instagram', label: 'Instagram de Somos Río Lempa', href: ''},
-  {network: 'youtube', label: 'YouTube de Somos Río Lempa', href: ''},
+  {network: 'facebook', label: 'Facebook de Somos Río Lempa', href: 'https://www.facebook.com/somosriolempa.sv'},
+  {network: 'instagram', label: 'Instagram de Somos Río Lempa', href: 'https://www.instagram.com/somosriolempa.sv/'},
+  {network: 'youtube', label: 'YouTube de Somos Río Lempa', href: 'https://www.youtube.com/@somosriolempa_sv'},
+  {network: 'linkedin', label: 'LinkedIn de Somos Río Lempa', href: 'https://www.linkedin.com/company/somosriolempa-sv'},
 ];
 
 // TODO(SRL): agregar los logotipos (ver `logo`); mientras tanto se muestra el nombre.

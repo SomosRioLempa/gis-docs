@@ -24,5 +24,12 @@ export default function SocialIcon({network}: {network: SocialNetwork}): ReactNo
           <path d="M10 9v6l5-3z" fill="currentColor" />
         </svg>
       );
+    case 'linkedin':
+      return (
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true" focusable="false">
+          <rect x="3" y="3" width="18" height="18" rx="4" />
+          <path d="M8 10.5V16M8 7.75v.01M12 16v-5.5M12 13a2.5 2.5 0 0 1 5 0v3" />
+        </svg>
+      );
   }
 }
