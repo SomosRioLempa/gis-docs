@@ -1,71 +1,78 @@
 import type {ReactNode} from 'react';
 import Layout from '@theme/Layout';
-import Link from '@docusaurus/Link';
-import ProjectCard from '../components/ProjectCard';
+import useBrokenLinks from '@docusaurus/useBrokenLinks';
+import HomepageHero from '../components/HomepageHero';
+import WaveDivider from '../components/WaveDivider';
+import SectionHeading from '../components/SectionHeading';
+import DocumentationGroups from '../components/DocumentationGroups';
+import StatsBand from '../components/StatsBand';
+import Testimonial from '../components/Testimonial';
 import projects from '../data/projects';
+import {useDocsIndex} from '../data/docsIndex';
+import {homepageStats, homepageTestimonial} from '../data/homepage';
 import styles from './index.module.css';
 
-function MapaLempa(): ReactNode {
-  return (
-    <div className="cuencaCard">
-      <div className="cuencaCard__title">
-        CUENCA DEL RÍO LEMPA
-      </div>
-
-      <div className="cuencaCard__map">
-        <img
-          src="/img/cuenca-rio-lempa.svg"
-          alt="Cuenca del río Lempa"
-        />
-      </div>
-    </div>
-  );
-}
+const DOCS_SECTION_ID = 'documentacion';
 
 export default function Home(): ReactNode {
+  // Registra el ancla para el verificador de enlaces de Docusaurus.
+  useBrokenLinks().collectAnchor(DOCS_SECTION_ID);
+  const {collections} = useDocsIndex();
+  const featured = projects.find((project) => project.featured) ?? projects[0];
+
+  const groups = projects.map((project) => ({
+    project,
+    // La página raíz de la colección ya está enlazada desde el título de la tarjeta.
+    docs: (collections[project.id] ?? []).filter(
+      (doc) => doc.permalink.replace(/\/$/, '') !== `/${project.routeBasePath}`,
+    ),
+  }));
+
   return (
-    <Layout title="Portal de documentación geográfica" description="Guías y lineamientos geográficos del Programa Somos Río Lempa">
+    <Layout
+      title="Portal de documentación geográfica"
+      description="Guías y lineamientos geográficos del Programa Somos Río Lempa">
       <main>
-        <header className={styles.hero}>
-          <div className="container">
-            <div className={styles.heroGrid}>
-              <div className={styles.heroCopy}>
-                <p className={styles.kicker}>Equipo MIRA - Programa Somos Río Lempa</p>
-                <h1>Conocimiento geográfico que <em>fluye</em> y se comparte.</h1>
-                <p className={styles.lead}>Punto de acceso público a guías, estándares y recursos para producir información territorial clara, consistente y reutilizable.</p>
-                <div className={styles.actions}>
-                  <a className="button button--primary button--lg" href="#documentacion">Ver documentación disponible</a>
-                </div>
-                <div className={styles.meta}>
-                  <span><strong>{projects.length}</strong> {projects.length === 1 ? 'publicación disponible' : 'publicaciones disponibles'}</span>
-                  <span><strong>Acceso abierto</strong> para equipos y socios en territorio</span>
-                </div>
-              </div>
-              <div className={styles.heroVisual}>
-                <div className={styles.mapCard}>                  
-                  <MapaLempa />
-                </div>
-              </div>
-            </div>
-          </div>
-        </header>
+        <HomepageHero
+          eyebrow="Documentación geográfica del Programa Somos Río Lempa"
+          title={
+            <>
+              Conocimiento geográfico que <em>fluye</em> y se comparte.
+            </>
+          }
+          description="Punto de acceso público a guías, estándares y recursos para producir información territorial clara, consistente y reutilizable."
+          primaryAction={{label: 'Ver documentación disponible', to: `#${DOCS_SECTION_ID}`}}
+          secondaryAction={
+            featured ? {label: `Abrir ${featured.title}`, to: `/${featured.routeBasePath}/`} : undefined
+          }
+          meta={[
+            {
+              value: projects.length,
+              label: projects.length === 1 ? 'publicación disponible' : 'publicaciones disponibles',
+            },
+            {value: 'Acceso abierto', label: 'para equipos y socios en territorio'},
+            
+          ]}
+        />
 
-        <section className={styles.projects} id="documentacion">
-          <div className="container">
-            <div className={styles.sectionHead}>
-              <div><h2>Documentación disponible</h2></div> 
-            </div>
-            <div className={styles.projectGrid}>{projects.map((project) => <ProjectCard key={project.id} project={project}/>)}</div>
+        <section id={DOCS_SECTION_ID} className={styles.documentation} aria-labelledby="documentacion-titulo">
+          <WaveDivider placement="top" className={styles.heroWave} />
+          <div className={`container ${styles.inner}`}>
+            <SectionHeading
+              id="documentacion-titulo"
+              eyebrow="Explora la documentación"
+              title={
+                <>
+                  Documentación <em>disponible</em>
+                </>
+              }
+            />
+            <DocumentationGroups groups={groups} />
           </div>
         </section>
 
-        <section className={styles.principles}>
-          <div className="container">
-            <div className={styles.principleGrid}>
-              
-            </div>
-          </div>
-        </section>
+        {homepageStats && <StatsBand {...homepageStats} />}
+        {homepageTestimonial && <Testimonial {...homepageTestimonial} />}
       </main>
     </Layout>
   );

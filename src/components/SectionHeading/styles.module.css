@@ -1,0 +1,54 @@
+.heading {
+  --eyebrow-accent: var(--srl-green);
+  --eyebrow-color: var(--srl-link);
+  --title-color: var(--srl-heading);
+  --title-highlight: var(--srl-highlight);
+  --description-color: var(--srl-text-muted);
+  max-width: 48rem;
+}
+
+.onDark {
+  --eyebrow-accent: var(--srl-blue);
+  --eyebrow-color: rgb(255 255 255 / 0.82);
+  --title-color: var(--srl-white);
+  --title-highlight: var(--srl-blue-light);
+  --description-color: rgb(255 255 255 / 0.78);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0 0 0.75rem;
+  color: var(--eyebrow-color);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: '';
+  width: 32px;
+  height: 2px;
+  background: var(--eyebrow-accent);
+}
+
+.title {
+  margin: 0;
+  color: var(--title-color);
+  font-size: clamp(1.9rem, 4.5vw, 3rem);
+  line-height: 1.12;
+}
+
+.title em {
+  font-style: normal;
+  color: var(--title-highlight);
+}
+
+.description {
+  margin: 1.25rem 0 0;
+  color: var(--description-color);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}

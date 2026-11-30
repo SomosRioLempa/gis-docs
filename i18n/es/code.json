@@ -1,0 +1,42 @@
+{
+  "theme.SearchBar.label": {
+    "message": "Buscar",
+    "description": "Etiqueta y placeholder de la barra de búsqueda (@easyops-cn/docusaurus-search-local)"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Ver todos los resultados",
+    "description": "Enlace a la página de resultados"
+  },
+  "theme.SearchBar.noResultsText": {
+    "message": "Sin resultados",
+    "description": "Mensaje cuando la búsqueda no encuentra coincidencias"
+  },
+  "theme.SearchBar.searchInContext": {
+    "message": "Ver todos los resultados en \"{context}\"",
+    "description": "Enlace a resultados dentro de un contexto"
+  },
+  "theme.SearchBar.seeAllOutsideContext": {
+    "message": "Ver todos los resultados fuera de \"{context}\"",
+    "description": "Enlace a resultados fuera del contexto actual"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Resultados de búsqueda para \"{query}\"",
+    "description": "Título de la página de resultados"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Buscar en la documentación",
+    "description": "Título de la página de búsqueda sin consulta"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "1 documento encontrado|{count} documentos encontrados",
+    "description": "Número de documentos encontrados (singular|plural)"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "No se encontraron documentos",
+    "description": "Mensaje de la página de resultados sin coincidencias"
+  },
+  "theme.SearchPage.searchContext.everywhere": {
+    "message": "En todo el sitio",
+    "description": "Opción de contexto: todo el sitio"
+  }
+}

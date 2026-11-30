@@ -1,0 +1,79 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: var(--srl-target);
+  padding: 0.75rem 1.5rem;
+  border: 2px solid transparent;
+  border-radius: var(--srl-pill);
+  font-family: var(--srl-sans);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: background-color 0.25s, border-color 0.25s, color 0.25s, transform 0.2s;
+}
+
+.button:hover {
+  text-decoration: none;
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.arrow {
+  transition: transform 0.25s;
+}
+
+.button:hover .arrow,
+.button:focus-visible .arrow {
+  transform: translateX(4px);
+}
+
+.sm {
+  min-height: 40px;
+  padding: 0.5rem 1.125rem;
+  font-size: 0.875rem;
+}
+
+/* Verde biodiversidad en su derivado AA (blanco 5.05:1) */
+.primary {
+  background: var(--srl-green-strong);
+  color: var(--srl-white);
+  box-shadow: 0 10px 25px -8px rgb(8 158 73 / 0.5);
+}
+
+.primary:hover,
+.primary:active {
+  background: var(--srl-green-stronger);
+  color: var(--srl-white);
+}
+
+.outline {
+  border-color: var(--srl-line-strong);
+  color: var(--srl-text);
+}
+
+.outline:hover {
+  border-color: var(--srl-text);
+  color: var(--srl-text);
+}
+
+/* Contorno claro para fondos azul noche / azul profundo */
+.outlineLight {
+  border-color: rgb(255 255 255 / 0.55);
+  color: var(--srl-white);
+}
+
+.outlineLight:hover,
+.outlineLight:active {
+  background: var(--srl-white);
+  border-color: var(--srl-white);
+  color: var(--srl-dark-blue);
+}
+
+.outlineLight:focus-visible {
+  outline-color: var(--srl-blue-soft);
+}

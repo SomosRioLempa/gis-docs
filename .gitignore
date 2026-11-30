@@ -9,3 +9,4 @@ npm-debug.log*
 # Claude Code (archivos locales)
 .claude/settings.local.json
 CLAUDE.local.md
+srl-docusaurus.html

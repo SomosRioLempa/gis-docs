@@ -1,0 +1,124 @@
+/* Fondo siempre azul profundo/noche: idéntico en tema claro y oscuro */
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  min-height: 78vh;
+  min-height: 78svh;
+  overflow: hidden;
+  color: var(--srl-white);
+  background:
+    linear-gradient(to top, var(--srl-dark-blue) 0%, rgb(19 59 98 / 0.55) 45%, rgb(19 59 98 / 0.15)),
+    radial-gradient(80% 60% at 75% 25%, rgb(8 158 73 / 0.85), transparent 70%),
+    radial-gradient(70% 70% at 15% 40%, rgb(20 159 218 / 0.8), transparent 70%),
+    var(--srl-navy);
+}
+
+.hero :focus-visible {
+  outline-color: var(--srl-blue-soft);
+}
+
+/* ---------- Contenido ---------- */
+.content {
+  position: relative;
+  z-index: 1;
+  padding-top: 7.5rem;
+  padding-bottom: 9.5rem;
+}
+
+@media (min-width: 768px) {
+  .content {
+    padding-top: 8.75rem;
+    padding-bottom: 12rem;
+  }
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin: 0;
+  padding: 0.45rem 1rem;
+  border-radius: var(--srl-pill);
+  background: rgb(255 255 255 / 0.12);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: '';
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--srl-orange);
+}
+
+.title {
+  max-width: 860px;
+  margin: 1.375rem 0;
+  color: var(--srl-white);
+  font-size: clamp(2.6rem, 7vw, 5rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+
+/* Tinte claro del agua: ≥ 4.6:1 sobre la franja inferior del hero (#149fda daba 2.9–3.4:1) */
+.title em {
+  font-style: normal;
+  color: var(--srl-blue-light);
+}
+
+.description {
+  max-width: 560px;
+  margin: 0;
+  color: rgb(255 255 255 / 0.88);
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+  margin-top: 2.25rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2.5rem;
+  margin: 2.5rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgb(255 255 255 / 0.2);
+  max-width: 720px;
+}
+
+.meta dt {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--srl-white);
+}
+
+.meta dd {
+  margin: 0.15rem 0 0;
+  font-size: 0.85rem;
+  color: rgb(255 255 255 / 0.78);
+}
+
+@media (max-width: 600px) {
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .meta {
+    flex-direction: column;
+    gap: 0.875rem;
+  }
+}
