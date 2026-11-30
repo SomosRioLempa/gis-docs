@@ -17,7 +17,12 @@ const documentationProjects = projects as DocumentationProjectConfig[];
 const config: Config = {
   title: 'GIS Somos Río Lempa',
   tagline: 'Documentación geográfica abierta, clara y reutilizable',
-  favicon: 'img/favicon.svg',
+  // Monograma SRL del logo oficial. favicon.ico incluye 16, 32 y 48 px.
+  favicon: 'favicon.ico',
+  headTags: [
+    {tagName: 'link', attributes: {rel: 'icon', type: 'image/png', sizes: '192x192', href: '/img/favicon-192.png'}},
+    {tagName: 'link', attributes: {rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png'}},
+  ],
   url: 'https://gis-docs.rio.sv',
   baseUrl: '/',
   organizationName: 'somos-rio-lempa',
