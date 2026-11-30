@@ -16,6 +16,7 @@ Stack:
 - npm (existe `package-lock.json`)
 - Node.js ≥ 20 (CI usa Node 22)
 - GitHub Pages vía GitHub Actions
+- Búsqueda local: `@easyops-cn/docusaurus-search-local` (índice generado en el build, sin servicio externo)
 
 ---
 
@@ -27,7 +28,12 @@ sidebars/<coleccion>.ts     # Navegación tipada de cada colección
 projects.json               # Registro central de colecciones (rutas + tarjetas de la portada)
 src/data/projects.ts        # Tipado de projects.json
 src/pages/index.tsx         # Portada
-src/components/             # Componentes React (.tsx + CSS Modules)
+src/components/             # Componentes React (carpeta por componente: index.tsx + styles.module.css)
+src/data/homepage.ts        # Cifras y cita de la portada (null = no se muestran; solo datos aprobados)
+src/data/site.ts            # Footer: texto, redes, socios (CRS/FIAES) y enlaces legales (vacío = oculto)
+src/theme/Footer/Layout/    # Único swizzle (eject "safe"): onda, marca y franja legal del footer
+plugins/docs-index.ts       # Plugin local: expone títulos/descripciones reales de los docs a la portada
+i18n/es/code.json           # Traducciones de interfaz (textos de la búsqueda local)
 src/css/custom.css          # Sistema visual SRL
 static/img/<coleccion>/     # Figuras de cada colección
 static/downloads/           # PDF descargables

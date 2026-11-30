@@ -1,0 +1,61 @@
+/**
+ * Datos institucionales configurables del sitio (footer).
+ *
+ * Todo bloque vacío o `null` no se muestra. Completar solo con URLs y textos
+ * aprobados; no usar `href="#"` ni enlaces provisionales (ver CLAUDE.md).
+ * Las columnas de enlaces, el logo y el copyright del footer se configuran en
+ * `themeConfig.footer` de docusaurus.config.ts.
+ */
+
+export type SocialNetwork = 'facebook' | 'instagram' | 'youtube';
+
+export interface SocialLink {
+  network: SocialNetwork;
+  /** Nombre accesible del enlace, p. ej. "Facebook de Somos Río Lempa". */
+  label: string;
+  /** URL oficial. Mientras esté vacía, el icono no se muestra. */
+  href: string;
+}
+
+export interface FooterPartner {
+  /** Nombre de la organización: texto alternativo del logo y respaldo si no hay logo. */
+  name: string;
+  /** Ruta dentro de static/, p. ej. 'img/brand/crs-logo.svg'. Sin logo se muestra el nombre. */
+  logo?: string;
+  /** Versión para modo oscuro (opcional), si el logo no se lee sobre azul. */
+  logoDark?: string;
+  href?: string;
+}
+
+export interface FooterPartners {
+  title: string;
+  items: FooterPartner[];
+}
+
+export interface LegalLink {
+  label: string;
+  href: string;
+}
+
+/**
+ * Texto institucional bajo el logo del footer. `null` usa el `tagline` de
+ * docusaurus.config.ts.
+ */
+// TODO(SRL): texto de misión aprobado para el footer, si se quiere distinto del tagline.
+export const footerDescription: string | null = null;
+
+// TODO(SRL): pegar las URLs oficiales. Cada icono aparece bajo el logo en cuanto su `href` tiene valor.
+export const socialLinks: SocialLink[] = [
+  {network: 'facebook', label: 'Facebook de Somos Río Lempa', href: ''},
+  {network: 'instagram', label: 'Instagram de Somos Río Lempa', href: ''},
+  {network: 'youtube', label: 'YouTube de Somos Río Lempa', href: ''},
+];
+
+// TODO(SRL): agregar los logotipos (ver `logo`); mientras tanto se muestra el nombre.
+export const footerPartners: FooterPartners | null = {
+  title: 'Co-líderes del programa',
+  items: [{name: 'CRS'}, {name: 'FIAES'}],
+};
+
+// TODO(SRL): URLs de política de privacidad y términos de uso.
+export const legalLinks: LegalLink[] = [];

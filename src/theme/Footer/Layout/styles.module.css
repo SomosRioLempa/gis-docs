@@ -1,0 +1,189 @@
+/* Azul noche (claro) / azul profundo (oscuro) vía --ifm-footer-background-color */
+.footer {
+  position: relative;
+  margin-top: 5rem;
+  padding: 0;
+  color: rgb(255 255 255 / 0.75);
+}
+
+.footer :focus-visible {
+  outline-color: var(--srl-blue-soft);
+}
+
+.wave {
+  color: var(--ifm-footer-background-color);
+}
+
+/* ---------- Rejilla principal ---------- */
+.grid {
+  display: grid;
+  gap: 3rem;
+  padding-top: 4rem;
+  padding-bottom: 3rem;
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 1.4fr 3.2fr;
+    gap: 3rem;
+  }
+
+  .withPartners {
+    grid-template-columns: 1.4fr 2.2fr 1fr;
+  }
+}
+
+/* ---------- Marca ---------- */
+.logoSlot {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+}
+
+.logoSlot :global(.footer__logo) {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 40px;
+  margin: 0;
+}
+
+.description {
+  max-width: 24rem;
+  margin: 1.25rem 0 0;
+  color: rgb(255 255 255 / 0.75);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+.social {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.socialLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--srl-target);
+  height: var(--srl-target);
+  border-radius: 50%;
+  background: rgb(255 255 255 / 0.1);
+  color: var(--srl-white);
+  transition: background-color 0.2s;
+}
+
+.socialLink:hover {
+  background: var(--srl-blue);
+  color: var(--srl-white);
+}
+
+.socialLink svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* ---------- Columnas de enlaces (Footer/Links nativo) ---------- */
+.links :global(.footer__links) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 2.5rem 2rem;
+  margin: 0;
+}
+
+.links :global(.footer__col) {
+  max-width: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links :global(.footer__items) {
+  margin: 0;
+}
+
+/* ---------- Socios (oculto mientras footerPartners sea null) ---------- */
+.partnerList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Cada socio ocupa una caja blanca de tamaño fijo: espacio reservado para su logo */
+.partner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 7.5rem;
+  height: 4rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: var(--srl-radius-sm);
+  background: var(--srl-white);
+  color: var(--srl-dark-blue);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.partner a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: inherit;
+}
+
+.partnerLogo {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ---------- Franja inferior ---------- */
+.bottom {
+  border-top: 1px solid rgb(255 255 255 / 0.1);
+}
+
+.bottomInner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .bottomInner {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
+
+.legal {
+  display: flex;
+  gap: 1.25rem;
+  font-size: 0.75rem;
+}
+
+.legal a {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--srl-target);
+  color: rgb(255 255 255 / 0.72);
+}
+
+.legal a:hover {
+  color: var(--srl-white);
+  text-decoration: none;
+}
